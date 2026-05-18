@@ -1,0 +1,16 @@
+Tc_001
+Scenario: Verify if the user is able to login with valid credential
+Required Data:  URL=:https://demowebshop.tricentics.com/
+                Email=sanchitamhetre3@gmail.com
+                Password:Sanchita@2003
+                
+Steps:
+1. Launch Browser(Chrome)
+2. Navigate to DemoWebShop
+3. Click on login link
+4. Enter Valid Email and Password
+5. Click on login button
+6. Click on account link(email name link)
+7. Verify if user is navigated to "My Account" page
+8. Click on logout link
+9. Verify if user is navigated to home page.
